@@ -6,3 +6,9 @@
 
 - Random oracles are practical: a paradigm for designing efficient protocols, Bellare & Rogaway  
   https://dl.acm.org/citation.cfm?doid=168588.168596
+
+
+# Interest
+
+- Formal encryption, Rogaway  
+  http://web.cs.ucdavis.edu/~rogaway/papers/equiv.pdf
