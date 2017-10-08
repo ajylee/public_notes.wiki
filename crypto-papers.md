@@ -12,3 +12,6 @@
 
 - Formal encryption, Rogaway  
   http://web.cs.ucdavis.edu/~rogaway/papers/equiv.pdf
+
+- Rogaway's papers  
+  http://web.cs.ucdavis.edu/~rogaway/papers/index.html
