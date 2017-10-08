@@ -1,4 +1,4 @@
-- Projects  
+- Interesting Projects  
   https://www.wireguard.com/todo/  
   https://github.com/endeav0r/falcon  
 
