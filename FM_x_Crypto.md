@@ -12,7 +12,9 @@ Papers
 
 Isabelle
 
-- Next 700 Theorem provers -- https://www.cl.cam.ac.uk/~lp15/papers/Isabelle/chap700.pdf
+- [Next 700 Theorem provers](https://www.cl.cam.ac.uk/~lp15/papers/Isabelle/chap700.pdf) -- Paulson
+- A Formal Approach for Proof Constructions in
+Cryptography -- http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.593.459&rep=rep1&type=pdf
 
 Protocol Provers
 
