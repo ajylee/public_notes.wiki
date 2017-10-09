@@ -5,7 +5,7 @@ Papers
 
 - [Component_Composition_Formal_Specification_and_Verification_of_Cryptographic_Properties]( https://www.researchgate.net/publication/260677407_Component_Composition_Formal_Specification_and_Verification_of_Cryptographic_Properties) (with TLS example)
 - [Limits of the Reactive Simulatability/UC of Dolev-Yao Models with Hashes](https://eprint.iacr.org/2006/068.pdf)
-- [A_Certifying_Compiler_for_Zero-Knowledge_Proofs_of_Knowledge_Based_on_Sigma-Protocols](https://www.researchgate.net/publication/221631926_A_Certifying_Compiler_for_Zero-Knowledge_Proofs_of_Knowledge_Based_on_Sigma-Protocols)
+- [A_Certifying_Compiler_for_Zero-Knowledge_Proofs_of_Knowledge_Based_on_Sigma-Protocols](https://www.researchgate.net/publication/221631926_A_Certifying_Compiler_for_Zero-Knowledge_Proofs_of_Knowledge_Based_on_Sigma-Protocols) (coq)
 - [Programming TLS in Isabelle](https://www.ethz.ch/content/dam/ethz/special-interest/infk/inst-infsec/information-security-group-dam/research/publications/pub2014/lochbihler14iw.pdf)
 - [DSA in Isabelle](https://www.cdc.informatik.tu-darmstadt.de/reports/reports/Sebastian_Kusch.diplom.pdf)
 - [Inductive Analysis of Protocols in Isabelle](http://doras.dcu.ie/17459/1/thesis-denis-butin-oneside.pdf) (HTTP)
