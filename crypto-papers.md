@@ -15,3 +15,11 @@
 
 - Rogaway's papers  
   http://web.cs.ucdavis.edu/~rogaway/papers/index.html
+
+
+# Big Lists
+
+- UCAM tech reports (not just crypto)  
+  https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-table.html
+
+- rogaway's page
