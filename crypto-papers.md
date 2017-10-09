@@ -16,6 +16,9 @@
 - Formal encryption, Rogaway  
   http://web.cs.ucdavis.edu/~rogaway/papers/equiv.pdf
 
+# Side Channels
+
+- May the Fourth, Microarchitectural SCA -- https://eprint.iacr.org/2017/806.pdf
 
 # Big Lists
 
