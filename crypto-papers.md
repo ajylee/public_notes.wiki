@@ -28,4 +28,7 @@
 - Rogaway's papers  
   http://web.cs.ucdavis.edu/~rogaway/papers/index.html
 
+- Craig Costello  
+  https://www.microsoft.com/en-us/research/people/craigco/
+
 - KU aggregator https://crypto.ku.edu.tr/aggregator/sources/1?page=7
