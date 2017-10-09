@@ -13,3 +13,8 @@ Protocol Provers
 - proverif
 - [tamarin-prover (docs)](https://tamarin-prover.github.io/manual/book/001_introduction.html)
 - [cryptoverif](http://prosecco.gforge.inria.fr/personal/bblanche/cryptoverif/)
+
+
+Specification
+
+- cryptol (?)
