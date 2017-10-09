@@ -12,7 +12,7 @@ Papers
 
 Isabelle
 
-Next 700 Theorem provers -- https://www.cl.cam.ac.uk/~lp15/papers/Isabelle/chap700.pdf
+- Next 700 Theorem provers -- https://www.cl.cam.ac.uk/~lp15/papers/Isabelle/chap700.pdf
 
 Protocol Provers
 
