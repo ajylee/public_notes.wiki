@@ -10,6 +10,9 @@ Papers
 - [DSA in Isabelle](https://www.cdc.informatik.tu-darmstadt.de/reports/reports/Sebastian_Kusch.diplom.pdf)
 - [Inductive Analysis of Protocols in Isabelle](http://doras.dcu.ie/17459/1/thesis-denis-butin-oneside.pdf)
 
+Isabelle
+
+Next 700 Theorem provers -- https://www.cl.cam.ac.uk/~lp15/papers/Isabelle/chap700.pdf
 
 Protocol Provers
 
