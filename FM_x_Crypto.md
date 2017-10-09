@@ -8,13 +8,13 @@ Papers
 - [A_Certifying_Compiler_for_Zero-Knowledge_Proofs_of_Knowledge_Based_on_Sigma-Protocols](https://www.researchgate.net/publication/221631926_A_Certifying_Compiler_for_Zero-Knowledge_Proofs_of_Knowledge_Based_on_Sigma-Protocols)
 - [Programming TLS in Isabelle](https://www.ethz.ch/content/dam/ethz/special-interest/infk/inst-infsec/information-security-group-dam/research/publications/pub2014/lochbihler14iw.pdf)
 - [DSA in Isabelle](https://www.cdc.informatik.tu-darmstadt.de/reports/reports/Sebastian_Kusch.diplom.pdf)
-- [Inductive Analysis of Protocols in Isabelle](http://doras.dcu.ie/17459/1/thesis-denis-butin-oneside.pdf)
+- [Inductive Analysis of Protocols in Isabelle](http://doras.dcu.ie/17459/1/thesis-denis-butin-oneside.pdf) (HTTP)
 
 Isabelle
 
 - [Next 700 Theorem provers](https://www.cl.cam.ac.uk/~lp15/papers/Isabelle/chap700.pdf) -- Paulson
-- A Formal Approach for Proof Constructions in
-Cryptography -- Kaiser and Buchmann -- http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.593.459&rep=rep1&type=pdf
+- [A Formal Approach for Proof Constructions in
+Cryptography](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.593.459&rep=rep1&type=pdf) -- Kaiser and Buchmann (HTTP)
 
 Protocol Provers
 
