@@ -10,6 +10,10 @@ http2: false
 anticache: true
 ~~~
 
+# Crypto utils
+
+- [ctmg](https://git.zx2c4.com/ctmg/about/) -- manage encrypted disk images
+- [pass](https://www.passwordstore.org/) -- password manager
 
 # Provers
 
