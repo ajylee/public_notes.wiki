@@ -7,6 +7,7 @@ Papers
 - [Limits of the Reactive Simulatability/UC of Dolev-Yao Models with Hashes](https://eprint.iacr.org/2006/068.pdf)
 - [A_Certifying_Compiler_for_Zero-Knowledge_Proofs_of_Knowledge_Based_on_Sigma-Protocols](https://www.researchgate.net/publication/221631926_A_Certifying_Compiler_for_Zero-Knowledge_Proofs_of_Knowledge_Based_on_Sigma-Protocols)
 - [Programming TLS in Isabelle](https://www.ethz.ch/content/dam/ethz/special-interest/infk/inst-infsec/information-security-group-dam/research/publications/pub2014/lochbihler14iw.pdf)
+- [DSA in Isabelle](https://www.cdc.informatik.tu-darmstadt.de/reports/reports/Sebastian_Kusch.diplom.pdf)
 
 
 Protocol Provers
