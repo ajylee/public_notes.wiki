@@ -1,6 +1,7 @@
 Isabelle Proofs / Papers
 - [Game Based Crypto](https://www.isa-afp.org/entries/Game_Based_Crypto.html) -- Isabelle CryptHOL proofs.
 - [CryptHOL](https://www.isa-afp.org/entries/CryptHOL.html)
+- [Compositional Properties of Crypto-Based Components](https://www.isa-afp.org/entries/CryptoBasedCompositionalProperties.html)
 
 Papers
 
