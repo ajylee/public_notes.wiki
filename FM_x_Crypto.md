@@ -1,3 +1,6 @@
+Roadmap
+- [Gaps in Protocol Proving](https://eprint.iacr.org/2017/982.pdf) -- Cohn-Gordon, Cremers
+
 Isabelle Proofs
 - [Game Based Crypto](https://www.isa-afp.org/entries/Game_Based_Crypto.html) -- Uses CryptHOL.
 - [CryptHOL](https://www.isa-afp.org/entries/CryptHOL.html)
