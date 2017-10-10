@@ -23,7 +23,7 @@ Cryptography](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.593.459&r
 
 Cryptanalysis
 
-- [Differential Cryptanalysis With SAT](https://www.nccgroup.trust/globalassets/our-research/us/whitepapers/sat.ursa-white-paper7.18.2014.pdf)
+- [Differential Cryptanalysis With SAT](https://www.nccgroup.trust/globalassets/our-research/us/whitepapers/sat.ursa-white-paper7.18.2014.pdf) - Kircanski
 
 
 Protocol Provers
