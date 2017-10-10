@@ -1,4 +1,4 @@
-Isabelle Proofs / Papers
+Isabelle Proofs
 - [Game Based Crypto](https://www.isa-afp.org/entries/Game_Based_Crypto.html) -- Uses CryptHOL.
 - [CryptHOL](https://www.isa-afp.org/entries/CryptHOL.html)
 - [Compositional Properties of Crypto-Based Components - Spichkova](https://www.isa-afp.org/entries/CryptoBasedCompositionalProperties.html)
