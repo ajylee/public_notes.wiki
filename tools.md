@@ -44,3 +44,6 @@ I have had intermittent problems with the main TUM site, so I would go with Camb
 sha256sums
 - Isabelle2016-1_dmg.tar.gz: `3c48ab1655a5a77962fe2583776c1ab949b1dffe1f092bf118559a9624a3aae7`
 - Isabelle2016-1.dmg: `99669bf27bff93be4f860993883848c49a007308ef69b363954a8c2feaa1a314`
+- ISabelle2017.dmg: TODO
+
+Also, for the proof archive, see [using AFP](https://www.isa-afp.org/using.html)
