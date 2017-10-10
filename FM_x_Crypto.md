@@ -13,7 +13,7 @@ Papers
  Butin thesis (HTTP)
 - [Cremers' publications](https://www.cs.ox.ac.uk/people/cas.cremers/publications/index.html)
 
-- [DSA "correctness" in Isabelle](https://www.cdc.informatik.tu-darmstadt.de/reports/reports/Sebastian_Kusch.diplom.pdf) -- Kusch thesis. Contains DSA.thy.
+- [DSA "correctness" but not security in Isabelle](https://www.cdc.informatik.tu-darmstadt.de/reports/reports/Sebastian_Kusch.diplom.pdf) -- Kusch thesis. Contains DSA.thy.
 
 
 Isabelle
