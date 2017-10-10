@@ -21,6 +21,11 @@ Isabelle
 Cryptography](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.593.459&rep=rep1&type=pdf) -- Kaiser and Buchmann (HTTP)
 - [Strong Invariants for the Efficient Construction of Machine-Checked Protocol Security Proofs](https://www.inf.ethz.ch/personal/basin/pubs/meier10.pdf) -- Meier, Cremers, Basin 
 
+Cryptanalysis
+
+- [Differential Cryptanalysis With SAT](https://www.nccgroup.trust/globalassets/our-research/us/whitepapers/sat.ursa-white-paper7.18.2014.pdf)
+
+
 Protocol Provers
 
 - proverif
