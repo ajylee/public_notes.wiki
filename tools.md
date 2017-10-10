@@ -10,6 +10,23 @@ http2: false
 anticache: true
 ~~~
 
+Example Script
+
+~~~python
+from mitmproxy import ctx
+
+to_replace = br'''match(/^abc$/)'''
+
+sub = br'match(/.*/)'
+
+def response(flow):
+    ctx.log.info(flow.request.path)
+    if flow.request.path == '/example_path':
+        #flow.response.content = flow.response.content.replace(to_replace, sub)
+        ctx.log.info('bla!')
+        ctx.log.info('hello hi {}'.format(flow.request.path))
+~~~
+
 # Crypto utils
 
 - [ctmg](https://git.zx2c4.com/ctmg/about/) -- manage encrypted disk images
