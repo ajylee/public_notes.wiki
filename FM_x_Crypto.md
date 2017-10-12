@@ -15,6 +15,7 @@ Papers
 - [Inductive Analysis of Protocols in Isabelle](http://doras.dcu.ie/17459/1/thesis-denis-butin-oneside.pdf) -
  Butin thesis (HTTP)
 - [Cremers' publications](https://www.cs.ox.ac.uk/people/cas.cremers/publications/index.html)
+- [Larry Paulson's publications](https://www.cl.cam.ac.uk/~lp15/)
 
 - [DSA "correctness" but not security in Isabelle](https://www.cdc.informatik.tu-darmstadt.de/reports/reports/Sebastian_Kusch.diplom.pdf) -- Kusch thesis. Contains DSA.thy.
 
