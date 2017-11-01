@@ -10,6 +10,9 @@
 - Probabilistic encryption & how to play mental poker keeping secret all partial information, Goldwasser and Micali  
   https://dl.acm.org/citation.cfm?id=802212
 
+- Tweakable Block Ciphers  
+  https://people.eecs.berkeley.edu/~daw/papers/tweak-joc.pdf
+
 
 # Interest
 
