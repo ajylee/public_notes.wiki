@@ -16,13 +16,13 @@ https://stackoverflow.com/questions/25385934/setting-environment-variables-via-l
 <plist version="1.0">
 <dict>
   <key>Label</key>
-  <string>my.startup</string>
+  <string>my.envvars</string>
   <key>ProgramArguments</key>
   <array>
     <string>sh</string>
     <string>-c</string>
     <string>
-    launchctl setenv setenv LC_ALL us_en.UTF-8
+    launchctl setenv LC_ALL us_en.UTF-8
     </string>
 
   </array>
